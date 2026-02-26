@@ -1,0 +1,24 @@
+# Core Audio Processing
+pyaudio>=0.2.11
+numpy>=1.24.0
+
+# Speech Recognition
+faster-whisper>=1.0.0
+
+# Keyboard Listener
+pynput>=1.7.6
+
+# LLM Integration
+requests>=2.31.0
+
+# Text-to-Speech
+pydub>=0.25.1
+gTTS>=2.3.0
+pyttsx3>=2.90
+edge-tts>=6.1.0
+
+# Audio File Handling
+soundfile>=0.12.0
+
+# Utilities
+python-dotenv>=1.0.0

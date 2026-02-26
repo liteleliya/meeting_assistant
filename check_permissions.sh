@@ -1,0 +1,23 @@
+#!/bin/bash
+
+echo "════════════════════════════════════════════════════════════"
+echo "  macOS Accessibility Permissions Check"
+echo "════════════════════════════════════════════════════════════"
+echo ""
+echo "The keyboard listener needs Accessibility permissions to work."
+echo ""
+echo "👉 To grant permissions:"
+echo ""
+echo "1. Open System Settings (formerly System Preferences)"
+echo "2. Go to: Privacy & Security → Accessibility"
+echo "3. Find and enable:"
+echo "   • Terminal (if running from Terminal)"
+echo "   • Code (if running from VS Code)"
+echo "   • Python (if prompted)"
+echo ""
+echo "4. After granting permissions, restart the Meeting Assistant"
+echo ""
+echo "════════════════════════════════════════════════════════════"
+echo ""
+echo "Press any key to continue..."
+read -n 1
